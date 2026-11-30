@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mitos e verdades | ÍRIS</title>
+    <meta name="description" content="Quiz educativo para desmistificar informações sobre saúde feminina.">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-flower">✿</span>
+            <div><h1>ÍRIS</h1><p>SAÚDE FEMININA</p></div>
+        </div>
+        <nav class="navigation">
+            <a href="index.html">Início</a>
+            <a href="autocuidado.html">Autocuidado</a>
+            <a href="ciclo-menstrual.html">Ciclo menstrual</a>
+            <a href="saude-intima.html">Saúde íntima</a>
+            <a href="espaco-adolescente.html">Espaço adolescente</a>
+        </nav>
+        <a href="ajuda.html" class="header-button">Encontre ajuda</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="breadcrumb"><a href="index.html">Início</a><span>›</span>Mitos e verdades</div>
+            <span class="section-tag">INFORMAÇÃO QUE LIBERTA</span>
+            <h1>Quanto você sabe sobre o seu corpo?</h1>
+            <p class="lead">Teste seus conhecimentos e descubra por que tantas crenças populares não resistem à ciência. Sem nota de corte: o objetivo é aprender.</p>
+        </section>
+
+        <section class="content-section">
+            <div class="quiz" id="quiz">
+                <div class="quiz-contador">Pergunta 1</div>
+                <h2 class="quiz-pergunta">Carregando…</h2>
+                <div class="quiz-opcoes">
+                    <button type="button" data-resposta="mito">Mito</button>
+                    <button type="button" data-resposta="verdade">Verdade</button>
+                </div>
+                <p class="quiz-feedback" aria-live="polite"></p>
+                <div class="quiz-resultado">
+                    <h3>Resultado</h3>
+                    <p></p>
+                    <button class="reiniciar-quiz" type="button">Refazer quiz</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <span class="section-tag">RECAPITULANDO</span>
+            <h2>Algumas verdades importantes.</h2>
+            <div class="info-grid">
+                <article class="info-card">
+                    <h3>Menstruação não é "impureza"</h3>
+                    <p>É um processo fisiológico natural. Não há motivo para vergonha ou isolamento.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Vagina se limpa sozinha</h3>
+                    <p>Lavagens internas e produtos perfumados podem prejudicar a flora vaginal.</p>
+                </article>
+                <article class="info-card">
+                    <h3>Prevenção vale mais que remédio</h3>
+                    <p>Consultas, exames e vacinas ajudam a detectar e evitar problemas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <span class="section-tag">AINDA COM DÚVIDAS?</span>
+            <h2>Perguntar também é cuidar.</h2>
+            <p>Encontre respostas para as perguntas mais frequentes sobre saúde feminina.</p>
+            <a href="duvidas.html" class="primary-button">Ver dúvidas frequentes →</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo"><h2>ÍRIS</h2><p>Saúde feminina e autocuidado.</p></div>
+        <p>Informação e acolhimento para uma vida com mais conhecimento. Conteúdo educativo, não substitui orientação profissional.</p>
+        <span>© <span id="ano">2026</span> ÍRIS. Todos os direitos reservados.</span>
+    </footer>
+
+    <button class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | ÍRIS</title>
+    <meta name="description" content="Entre na sua conta ÍRIS.">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <main class="pagina-cadastro">
+
+        <section class="cadastro-container">
+
+            <div class="cadastro-intro">
+                <h1>Bem-vinda de volta ao ÍRIS 🌷</h1>
+                <p>
+                    Entre na sua conta para continuar
+                    aproveitando nosso espaço.
+                </p>
+            </div>
+
+            <form id="form-login">
+
+                <div class="campo-cadastro">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        required
+                    >
+                </div>
+
+                <div class="campo-cadastro">
+                    <label for="senha">Senha</label>
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        placeholder="Digite sua senha"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="botao-login">
+                    Entrar
+                </button>
+
+                <p id="mensagem-login"></p>
+
+            </form>
+
+            <p class="cadastro-login">
+                Ainda não possui uma conta?
+                <a href="cadastro.html">Criar conta</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script type="module" src="js/login.js"></script>
+
+</body>
+</html>
