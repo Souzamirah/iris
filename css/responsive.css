@@ -1,0 +1,122 @@
+/* ==========================================================
+   ÍRIS — Responsividade
+   ========================================================== */
+
+@media (max-width: 1024px) {
+    .header {
+        flex-wrap: wrap;
+        padding: 14px 5%;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-image {
+        min-height: 300px;
+        max-width: 560px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 760px) {
+    section {
+        padding: 64px 5%;
+    }
+
+    .header {
+        gap: 12px;
+    }
+
+    .header-button {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 8px 0 12px;
+    }
+
+    .navigation.menu-open {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 12px 4px;
+        border-bottom: 1px solid var(--borda);
+        text-align: center;
+    }
+
+    .navigation a::after {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flower-symbol {
+        font-size: 72px;
+    }
+
+    .footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .logo h1 { font-size: 22px; }
+    .logo-flower { width: 40px; height: 40px; font-size: 22px; }
+    .header-button { font-size: 11px; padding: 9px 12px; }
+    section h2 { font-size: 26px; }
+    .back-to-top { right: 14px; bottom: 14px; }
+}

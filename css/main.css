@@ -1,0 +1,489 @@
+/* ==========================================================
+   ÍRIS — Saúde Feminina e Autocuidado
+   Estilos base (layout, cabeçalho, seções da home e rodapé)
+   ========================================================== */
+
+:root {
+    --rosa-claro: #fff1f5;
+    --rosa-suave: #ffe1ea;
+    --rosa-medio: #f3a6bb;
+    --rosa-forte: #ad4569;
+    --rosa-escuro: #8f3a5d;
+    --ameixa: #4a2438;
+    --texto: #4c3a43;
+    --texto-suave: #7d6871;
+    --fundo: #fffaf8;
+    --branco: #ffffff;
+    --borda: #f0d9e1;
+    --sombra: 0 14px 40px rgba(143, 58, 93, 0.10);
+    --raio: 18px;
+    --fonte-corpo: "DM Sans", Arial, sans-serif;
+    --fonte-titulo: "Playfair Display", Georgia, serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-corpo);
+    color: var(--texto);
+    background: var(--fundo);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--fonte-titulo);
+    color: var(--ameixa);
+    line-height: 1.25;
+}
+
+/* ------------------ Cabeçalho ------------------ */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 16px 6%;
+    background: rgba(255, 250, 248, 0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--borda);
+    transition: box-shadow 0.3s ease;
+}
+
+.header.rolado {
+    box-shadow: 0 6px 24px rgba(74, 36, 56, 0.08);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-flower {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--rosa-suave);
+    color: var(--rosa-forte);
+    font-size: 26px;
+}
+
+.logo h1 {
+    font-size: 27px;
+    letter-spacing: 3px;
+    line-height: 1;
+}
+
+.logo p {
+    font-size: 9px;
+    letter-spacing: 2.6px;
+    color: var(--rosa-escuro);
+    margin-top: 4px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+.navigation a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--texto-suave);
+    position: relative;
+    padding: 6px 0;
+    transition: color 0.2s ease;
+}
+
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background: var(--rosa-forte);
+    transition: width 0.25s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--rosa-escuro);
+}
+
+.navigation a:hover::after,
+.navigation a.active::after {
+    width: 100%;
+}
+
+.header-button,
+.primary-button,
+.secondary-button {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.header-button,
+.primary-button {
+    background: var(--rosa-forte);
+    color: var(--branco);
+    box-shadow: 0 8px 20px rgba(173, 69, 105, 0.25);
+}
+
+.header-button:hover,
+.primary-button:hover {
+    background: var(--rosa-escuro);
+    transform: translateY(-2px);
+}
+
+.secondary-button {
+    background: transparent;
+    color: var(--rosa-escuro);
+    border: 1px solid var(--rosa-medio);
+}
+
+.secondary-button:hover {
+    background: var(--rosa-claro);
+    transform: translateY(-2px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    color: var(--rosa-escuro);
+    font-size: 26px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+/* ------------------ Elementos de seção ------------------ */
+
+section {
+    padding: 90px 6%;
+}
+
+.section-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.6px;
+    color: var(--rosa-forte);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+section h2 {
+    font-size: clamp(28px, 3.4vw, 42px);
+    margin-bottom: 20px;
+}
+
+section h2 span {
+    color: var(--rosa-forte);
+}
+
+section p {
+    color: var(--texto-suave);
+    max-width: 680px;
+}
+
+/* ------------------ Banner principal ------------------ */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    background: linear-gradient(180deg, var(--rosa-claro) 0%, var(--fundo) 100%);
+}
+
+.hero .hero-tag {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--rosa-escuro);
+}
+
+.hero h2 {
+    font-size: clamp(36px, 5vw, 60px);
+    margin: 18px 0 22px;
+}
+
+.hero p {
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.hero-image {
+    min-height: 380px;
+    border-radius: 30px;
+    background: radial-gradient(circle at 30% 20%, #fff 0%, var(--rosa-suave) 55%, #f6c8d7 100%);
+    display: grid;
+    place-items: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+}
+
+.hero-image::before,
+.hero-image::after {
+    content: "✿";
+    position: absolute;
+    color: rgba(173, 69, 105, 0.12);
+    font-size: 150px;
+}
+
+.hero-image::before { top: -40px; left: -20px; }
+.hero-image::after { bottom: -60px; right: -10px; }
+
+.image-decoration {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.image-decoration span {
+    display: block;
+    font-family: var(--fonte-titulo);
+    font-size: 24px;
+    color: var(--rosa-escuro);
+    margin-bottom: 12px;
+}
+
+.flower-symbol {
+    font-size: 96px;
+    color: var(--rosa-forte);
+    line-height: 1;
+}
+
+/* ------------------ Sobre / Categorias ------------------ */
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    margin: 0 auto;
+    font-size: 17px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-heading p {
+    margin: 0 auto;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.category-card {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: var(--raio);
+    padding: 32px 28px;
+    box-shadow: 0 6px 20px rgba(74, 36, 56, 0.04);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--sombra);
+    border-color: var(--rosa-medio);
+}
+
+.category-card.pink-card {
+    background: var(--rosa-claro);
+}
+
+.category-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--rosa-suave);
+    color: var(--rosa-forte);
+    font-size: 24px;
+    margin-bottom: 18px;
+}
+
+.category-card h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.category-card p {
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.card-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--rosa-forte);
+}
+
+/* ------------------ Espaço adolescente / Mensagem final ------------------ */
+
+.teen-section {
+    background: linear-gradient(120deg, var(--rosa-suave), #fce9f0);
+    text-align: center;
+}
+
+.teen-content {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.teen-content p {
+    margin: 0 auto 30px;
+}
+
+.final-message {
+    text-align: center;
+    padding: 100px 6%;
+}
+
+.final-message > span {
+    font-size: 40px;
+    color: var(--rosa-medio);
+}
+
+.final-message h2 {
+    margin: 12px 0 8px;
+}
+
+.final-message p {
+    margin: 0 auto;
+    letter-spacing: 1px;
+}
+
+/* ------------------ Rodapé ------------------ */
+
+.footer {
+    background: var(--ameixa);
+    color: #f9e9ef;
+    padding: 60px 6% 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-logo h2 {
+    color: var(--branco);
+    letter-spacing: 4px;
+}
+
+.footer-logo p,
+.footer p {
+    color: #e2c6d2;
+    font-size: 14px;
+    max-width: 420px;
+}
+
+.footer span {
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+    color: #c8a5b5;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 22px;
+}
+
+/* ------------------ Botão voltar ao topo ------------------ */
+
+.back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 90;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background: var(--rosa-forte);
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(173, 69, 105, 0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.back-to-top:hover {
+    transform: translateY(-3px);
+}
+
+/* ------------------ Animação de entrada ------------------ */
+
+.revelar {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.revelar.mostrar {
+    opacity: 1;
+    transform: none;
+}

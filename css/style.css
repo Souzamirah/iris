@@ -1,0 +1,389 @@
+
+/* ==========================
+   ÍRIS - IDENTIDADE VISUAL
+========================== */
+
+:root {
+    --roxo: #8061A8;
+    --roxo-escuro: #553C75;
+    --lilas: #F0E9F7;
+    --rosa: #E9AFC3;
+    --rosa-claro: #FDF0F5;
+    --fundo: #FFFCFE;
+    --texto: #403748;
+    --branco: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+/* CABEÇALHO */
+
+.header {
+    width: 100%;
+    min-height: 90px;
+    padding: 18px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: var(--branco);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.logo-flower {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    flex-shrink: 0;
+}
+
+.logo-flower svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+.logo h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo-escuro);
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.logo p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--roxo);
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 13px;
+    transition: .3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: var(--roxo);
+}
+
+.header-button,
+.primary-button {
+    background: var(--roxo);
+    color: white;
+    text-decoration: none;
+    padding: 13px 21px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.header-button:hover,
+.primary-button:hover {
+    background: var(--roxo-escuro);
+    transform: translateY(-2px);
+}
+
+/* BANNER PRINCIPAL */
+
+.hero {
+    min-height: 540px;
+    padding: 75px 9%;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 60px;
+    background: linear-gradient(120deg, #F4EEF9, #FFF3F7);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-tag,
+.section-tag {
+    color: var(--roxo);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.hero h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4.5vw, 57px);
+    line-height: 1.2;
+    margin: 22px 0;
+    color: var(--roxo-escuro);
+}
+
+.hero h2 span {
+    color: #C17F9F;
+}
+
+.hero-content > p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #746A78;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.secondary-button {
+    padding: 13px 21px;
+    border: 1px solid var(--roxo);
+    color: var(--roxo);
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* ESPAÇO DECORATIVO */
+
+.hero-image {
+    min-height: 350px;
+    border-radius: 48% 48% 35% 35%;
+    background: linear-gradient(145deg, #E7D9F1, #F5DCE8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.image-decoration {
+    text-align: center;
+    color: var(--roxo-escuro);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+}
+
+.flower-symbol {
+    font-size: 115px;
+    color: #C58BA9;
+    margin-top: 15px;
+}
+
+/* SOBRE */
+
+.about {
+    padding: 95px 20%;
+    text-align: center;
+}
+
+.about h2,
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+    color: var(--roxo-escuro);
+    margin: 18px 0;
+}
+
+.about h2 span {
+    color: #C17F9F;
+}
+
+.about p {
+    font-size: 15px;
+    line-height: 2;
+    color: #776D7B;
+}
+
+/* CATEGORIAS */
+
+.categories {
+    padding: 80px 9%;
+    background: #FAF7FC;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading p {
+    color: #817587;
+    font-size: 14px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.category-card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    text-decoration: none;
+    color: var(--texto);
+    border: 1px solid #EEE6F2;
+    transition: .3s;
+}
+
+.category-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px #5B3F7515;
+}
+
+.pink-card {
+    background: var(--rosa-claro);
+    border-color: #F4DCE6;
+}
+
+
+.category-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #FCE4ED, #F5D5E5);
+    font-size: 30px;
+    color: #B34B78;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 14px rgba(179, 75, 120, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover .category-icon {
+    transform: translateY(-3px) rotate(-5deg);
+    box-shadow: 0 8px 18px rgba(179, 75, 120, 0.16);
+}
+
+.pink-card .category-icon {
+    background: linear-gradient(145deg, #F9DDE9, #F3C9DC);
+    color: #A83D6B;
+}
+
+.category-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo-escuro);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #817587;
+    margin-bottom: 20px;
+}
+
+.card-link {
+    color: var(--roxo);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ESPAÇO ADOLESCENTE */
+
+.teen-section {
+    margin: 80px 9%;
+    padding: 65px;
+    border-radius: 25px;
+    background: linear-gradient(120deg, #F1E8F8, #FCECF2);
+}
+
+.teen-content {
+    max-width: 600px;
+}
+
+.teen-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo-escuro);
+    font-size: 36px;
+    margin: 20px 0;
+}
+
+.teen-content p {
+    color: #776D7B;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* MENSAGEM FINAL */
+
+.final-message {
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.final-message > span {
+    color: var(--rosa);
+    font-size: 40px;
+}
+
+.final-message h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--roxo-escuro);
+    font-size: 30px;
+    margin: 15px;
+}
+
+.final-message p {
+    color: #A17F9C;
+    font-size: 13px;
+}
+
+/* RODAPÉ */
+
+.footer {
+    background: #59436F;
+    color: white;
+    padding: 45px 9%;
+    text-align: center;
+}
+
+.footer-logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 12px 0;
+    color: #E8DCEC;
+}
+
+.footer > span {
+    display: block;
+    font-size: 11px;
+    margin-top: 25px;
+    color: #D9C9E3;
+}
