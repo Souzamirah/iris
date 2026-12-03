@@ -1,0 +1,317 @@
+
+/* ==========================================================
+   ÍRIS — Minha área / Perfil
+   ========================================================== */
+
+.perfil-pagina {
+    min-height: 100vh;
+    background: var(--fundo);
+    padding-bottom: 30px;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* Cabeçalho */
+
+.perfil-header {
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+    padding: 14px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.perfil-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--rosa-escuro);
+    text-decoration: none;
+    flex-shrink: 0;
+}
+
+.perfil-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.perfil-logo h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 0;
+    color: var(--ameixa);
+}
+
+.perfil-logo span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--rosa-escuro);
+}
+
+.perfil-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.perfil-nav a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 14px;
+    transition: color .2s;
+}
+
+.perfil-nav a:hover {
+    color: var(--rosa-forte);
+}
+
+/* Conteúdo */
+
+.perfil-conteudo {
+    width: min(1100px, 90%);
+    margin: 45px auto;
+}
+
+/* Boas-vindas */
+
+.perfil-boas-vindas {
+    background: linear-gradient(120deg, var(--rosa-escuro), var(--ameixa));
+    border-radius: 22px;
+    padding: 42px;
+    color: var(--branco);
+    position: relative;
+    overflow: hidden;
+}
+
+.perfil-boas-vindas::after {
+    content: "✿";
+    position: absolute;
+    right: 45px;
+    top: 5px;
+    font-size: 125px;
+    opacity: .13;
+    pointer-events: none;
+}
+
+.perfil-boas-vindas small {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.perfil-boas-vindas h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin: 12px 0;
+    color: var(--branco);
+}
+
+.perfil-boas-vindas p {
+    max-width: 540px;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Títulos das seções */
+
+.perfil-secao-titulo {
+    color: var(--ameixa);
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin: 38px 0 18px;
+}
+
+/* Cartões */
+
+.perfil-cartoes {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.perfil-card {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 25px;
+    text-decoration: none;
+    color: var(--texto);
+    transition: transform .2s, box-shadow .2s, border-color .2s;
+}
+
+.perfil-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px #8f3a5d18;
+    border-color: var(--rosa-medio);
+}
+
+.perfil-icone {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--rosa-claro);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.perfil-card h3 {
+    color: var(--rosa-escuro);
+    margin: 0 0 8px;
+    font-size: 17px;
+}
+
+.perfil-card p {
+    color: var(--texto-suave);
+    font-size: 13px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Dados pessoais */
+
+.perfil-dados {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    padding: 28px;
+    margin-top: 25px;
+}
+
+.perfil-dados h3 {
+    color: var(--ameixa);
+    margin-top: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.perfil-dado-linha {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--borda);
+    color: var(--texto);
+    font-size: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.perfil-dado-linha strong {
+    color: var(--rosa-escuro);
+}
+
+.perfil-dado-linha:last-of-type {
+    border-bottom: none;
+}
+
+/* Botão sair */
+
+.perfil-sair {
+    margin-top: 22px;
+    background: var(--rosa-claro);
+    color: var(--rosa-escuro);
+    border: 1px solid var(--rosa-suave);
+    padding: 12px 22px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+    transition: .2s;
+}
+
+.perfil-sair:hover {
+    background: var(--rosa-suave);
+}
+
+/* Mensagens e rodapé */
+
+#mensagem-perfil {
+    font-size: 13px;
+    margin-top: 12px;
+    color: var(--rosa-escuro);
+}
+
+.perfil-footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--texto-suave);
+    font-size: 12px;
+}
+
+/* Responsividade */
+
+@media (max-width: 760px) {
+    .perfil-header {
+        padding: 14px 5%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .perfil-nav {
+        justify-content: flex-start;
+        gap: 12px 18px;
+    }
+
+    .perfil-nav a {
+        font-size: 13px;
+    }
+
+    .perfil-conteudo {
+        margin-top: 28px;
+    }
+
+    .perfil-boas-vindas {
+        padding: 30px 24px;
+    }
+
+    .perfil-boas-vindas h1 {
+        font-size: 29px;
+    }
+
+    .perfil-boas-vindas::after {
+        right: 12px;
+        font-size: 80px;
+    }
+
+    .perfil-cartoes {
+        grid-template-columns: 1fr;
+    }
+
+    .perfil-dados {
+        padding: 21px;
+    }
+}
+
+@media (max-width: 420px) {
+    .perfil-logo img {
+        width: 42px;
+        height: 42px;
+    }
+
+    .perfil-logo h2 {
+        font-size: 22px;
+    }
+
+    .perfil-boas-vindas {
+        padding: 25px 20px;
+    }
+
+    .perfil-boas-vindas h1 {
+        font-size: 25px;
+    }
+
+    .perfil-secao-titulo {
+        font-size: 22px;
+    }
+
+    .perfil-card {
+        padding: 21px;
+    }
+}
