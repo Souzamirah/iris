@@ -5,69 +5,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Login | ÍRIS</title>
-    <meta name="description" content="Entre na sua conta ÍRIS.">
+    <title>Entrar | ÍRIS</title>
+    <meta name="description" content="Acesse sua conta ÍRIS.">
+
+    <link rel="icon" type="image/png" href="assets/images/logo-rosa.png">
 
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/pages.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <main class="pagina-cadastro">
+<main class="auth-pagina">
 
-        <section class="cadastro-container">
+    <section class="auth-container">
 
-            <div class="cadastro-intro">
-                <h1>Bem-vinda de volta ao ÍRIS 🌷</h1>
+        <aside class="auth-lateral">
+
+            <a href="index.html" class="auth-logo">
+                <img src="assets/images/iris-logo.png" alt="Logo ÍRIS">
+                <div>
+                    <h2>ÍRIS</h2>
+                    <span>SAÚDE FEMININA</span>
+                </div>
+            </a>
+
+            <div class="auth-lateral-text">
+                <h1>Seu espaço de cuidado espera por você.</h1>
+
                 <p>
-                    Entre na sua conta para continuar
-                    aproveitando nosso espaço.
+                    Continue sua jornada de conhecimento,
+                    autocuidado e informação sobre saúde feminina.
+                </p>
+            </div>
+
+            <p class="auth-frase">
+                ÍRIS — Informação também é uma forma de cuidado. 🌷
+            </p>
+
+        </aside>
+
+        <div class="auth-formulario">
+
+            <div class="auth-titulo">
+                <h2>Bem-vinda de volta!</h2>
+                <p>
+                    Entre na sua conta para acessar seu espaço pessoal.
                 </p>
             </div>
 
             <form id="form-login">
 
-                <div class="campo-cadastro">
+                <div class="auth-campo">
                     <label for="email">E-mail</label>
+
                     <input
                         type="email"
                         id="email"
                         name="email"
                         placeholder="Digite seu e-mail"
+                        autocomplete="email"
                         required
                     >
                 </div>
 
-                <div class="campo-cadastro">
+                <div class="auth-campo">
                     <label for="senha">Senha</label>
+
                     <input
                         type="password"
                         id="senha"
                         name="senha"
                         placeholder="Digite sua senha"
+                        autocomplete="current-password"
                         required
                     >
                 </div>
 
-                <button type="submit" id="botao-login">
-                    Entrar
+                <button
+                    type="submit"
+                    id="botao-login"
+                    class="auth-botao"
+                >
+                    Entrar na minha conta
                 </button>
 
-                <p id="mensagem-login"></p>
+                <p id="mensagem-login" aria-live="polite"></p>
 
             </form>
 
-            <p class="cadastro-login">
+            <p class="auth-alternativa">
                 Ainda não possui uma conta?
                 <a href="cadastro.html">Criar conta</a>
             </p>
 
-        </section>
+            <a href="index.html" class="auth-voltar">
+                ← Voltar para o início
+            </a>
 
-    </main>
+        </div>
 
-    <script type="module" src="js/login.js"></script>
+    </section>
+
+</main>
+
+<script type="module" src="js/login.js"></script>
 
 </body>
 </html>

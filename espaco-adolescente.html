@@ -1,98 +1,597 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Espaço adolescente | ÍRIS</title>
-    <meta name="description" content="Um espaço acolhedor com informações sobre puberdade, menstruação, corpo e autoestima para adolescentes.">
+    <meta name="description" content="Um espaço acolhedor com informações sobre puberdade, menstruação, autocuidado, saúde emocional e autoestima para adolescentes.">
+
+    <link rel="icon" type="image/png" href="assets/images/logo-rosa.png">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/pages.css">
     <link rel="stylesheet" href="css/responsive.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        .adolescente-section {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 55px 24px;
+        }
+
+        .adolescente-section h2 {
+            color: #4D2D63;
+            margin-bottom: 18px;
+        }
+
+        .adolescente-section > p {
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .adolescente-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 28px;
+        }
+
+        .adolescente-card {
+            background: #fff;
+            border: 1px solid #eee5f2;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(70, 40, 85, .05);
+        }
+
+        .adolescente-card h3 {
+            color: #684080;
+            margin: 12px 0;
+        }
+
+        .adolescente-card p {
+            line-height: 1.7;
+            font-size: 14px;
+        }
+
+        .adolescente-icone {
+            font-size: 30px;
+        }
+
+        .adolescente-lista {
+            display: grid;
+            gap: 18px;
+            list-style: none;
+            padding: 0;
+        }
+
+        .adolescente-lista li {
+            background: #F9F5FB;
+            padding: 20px;
+            border-radius: 13px;
+            line-height: 1.7;
+        }
+
+        .adolescente-lista strong {
+            color: #684080;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .adolescente-destaque {
+            background: #FCECF3;
+            padding: 25px;
+            border-radius: 16px;
+            line-height: 1.8;
+            margin: 25px 0;
+        }
+
+        .adolescente-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 25px;
+        }
+
+        .adolescente-links a {
+            display: inline-block;
+            padding: 12px 18px;
+            background: #F5EFF8;
+            color: #4D2D63;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .adolescente-links a:hover {
+            background: #E9DDF2;
+        }
+
+        .adolescente-aviso {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #665b6b;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .adolescente-section {
+                padding: 38px 18px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <header class="header">
-        <div class="logo">
-            <span class="logo-flower">✿</span>
-            <div><h1>ÍRIS</h1><p>SAÚDE FEMININA</p></div>
+<header class="header">
+
+    <div class="logo">
+        <a href="index.html">
+            <img src="assets/images/iris-logo.png"
+                 alt="Logo ÍRIS"
+                 class="logo-flower">
+        </a>
+
+        <div>
+            <h1>ÍRIS</h1>
+            <p>SAÚDE FEMININA</p>
         </div>
-        <nav class="navigation">
+    </div>
+
+    <nav class="navigation">
+        <a href="index.html">Início</a>
+        <a href="autocuidado.html">Autocuidado</a>
+        <a href="ciclo-menstrual.html">Ciclo menstrual</a>
+        <a href="saude-intima.html">Saúde íntima</a>
+        <a href="espaco-adolescente.html" class="active">Espaço adolescente</a>
+        <a href="duvidas.html">Dúvidas</a>
+    </nav>
+
+    <div class="header-actions">
+        <a href="login.html" class="header-account">Minha conta</a>
+        <a href="atendimento.html" class="header-button">Encontre atendimento</a>
+    </div>
+
+    <button class="menu-toggle"
+            type="button"
+            aria-label="Abrir menu"
+            aria-expanded="false">
+        ☰
+    </button>
+
+</header>
+
+<main>
+
+    <!-- APRESENTAÇÃO -->
+
+    <section class="page-hero">
+
+        <div class="breadcrumb">
             <a href="index.html">Início</a>
-            <a href="autocuidado.html">Autocuidado</a>
-            <a href="ciclo-menstrual.html">Ciclo menstrual</a>
-            <a href="saude-intima.html">Saúde íntima</a>
-            <a href="espaco-adolescente.html">Espaço adolescente</a>
-        </nav>
-        <a href="ajuda.html" class="header-button">Encontre ajuda</a>
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
-    </header>
+            <span>›</span>
+            Espaço adolescente
+        </div>
 
-    <main>
-        <section class="page-hero">
-            <div class="breadcrumb"><a href="index.html">Início</a><span>›</span>Espaço adolescente</div>
-            <span class="section-tag">ESSE ESPAÇO É SEU</span>
-            <h1>Seu corpo está mudando. Fazer perguntas faz parte do processo.</h1>
-            <p class="lead">Aqui você encontra informações sem julgamento sobre puberdade, menstruação, emoções e autoestima. Você não precisa saber tudo — pode perguntar.</p>
-        </section>
+        <span class="section-tag">ESSE ESPAÇO É SEU</span>
 
-        <section class="content-section">
-            <span class="section-tag">PUBERDADE</span>
-            <h2>Mudanças que fazem parte.</h2>
-            <p>A puberdade acontece em tempos diferentes para cada pessoa. O corpo cresce, a voz muda, aparecem pelos, a pele pode ficar mais oleosa e a menstruação começa. Tudo isso é esperado, mesmo quando parece estranho.</p>
-            <div class="info-grid">
-                <article class="info-card">
-                    <span class="numero">✿</span>
-                    <h3>Primeira menstruação</h3>
-                    <p>Pode vir sem aviso e os primeiros ciclos costumam ser irregulares. Isso é comum nos primeiros meses.</p>
-                </article>
-                <article class="info-card">
-                    <span class="numero">♡</span>
-                    <h3>Emoções intensas</h3>
-                    <p>Hormônios influenciam o humor. Sentir isso não significa que há algo errado com você.</p>
-                </article>
-                <article class="info-card">
-                    <span class="numero">✧</span>
-                    <h3>Autoestima</h3>
-                    <p>Compare menos, cuide-se mais. Seu valor não depende da aparência nem da opinião dos outros.</p>
-                </article>
-            </div>
-        </section>
+        <h1>Seu corpo está mudando. Fazer perguntas faz parte do processo.</h1>
 
-        <section class="content-section">
-            <span class="section-tag">DÚVIDAS COMUNS</span>
-            <h2>Você não está sozinha nisso.</h2>
-            <ul class="lista-icones">
-                <li><span class="icone">✿</span><div><strong>Como uso um absorvente?</strong><p>Escolha o tamanho conforme o fluxo, troque a cada poucas horas e lave as mãos antes e depois.</p></div></li>
-                <li><span class="icone">♡</span><div><strong>Posso praticar esportes na menstruação?</strong><p>Sim! Atividade física ajuda nas cólicas. Use a proteção que você se sinta confortável.</p></div></li>
-                <li><span class="icone">✧</span><div><strong>Com quem posso conversar?</strong><p>Um adulto de confiança, a mãe, uma tia, a professora ou um profissional de saúde. Pedir ajuda é coragem.</p></div></li>
-            </ul>
-        </section>
+        <p class="lead">
+            A adolescência é uma fase de descobertas, transformações
+            e novas experiências. Aqui você encontra informações
+            sobre seu corpo, saúde, emoções e autocuidado, sem
+            julgamentos e com acolhimento.
+        </p>
 
-        <section class="content-section">
-            <span class="section-tag">SAÚDE E SEGURANÇA</span>
-            <h2>Se algo te incomodar, procure ajuda.</h2>
-            <div class="destaque"><p>Se alguém te pedir segredos sobre seu corpo, tocar você sem consentimento ou fazer você se sentir desconfortável, conte a um adulto de confiança. Você tem direito de dizer não.</p></div>
-            <p>Em situações de risco, ligue <strong>180</strong> (Central de Atendimento à Mulher) ou <strong>190</strong> (Polícia Militar). Para conversar, o <strong>CVV 188</strong> atende 24 horas.</p>
-        </section>
+    </section>
 
-        <section class="cta-section">
-            <span class="section-tag">PRÓXIMO PASSO</span>
-            <h2>Entenda melhor o seu ciclo.</h2>
-            <p>Um calendário simples pode ajudar você a reconhecer seu ritmo e seus sinais.</p>
-            <a href="ciclo-menstrual.html" class="primary-button">Conhecer o ciclo menstrual →</a>
-        </section>
-    </main>
 
-    <footer class="footer">
-        <div class="footer-logo"><h2>ÍRIS</h2><p>Saúde feminina e autocuidado.</p></div>
-        <p>Informação e acolhimento para uma vida com mais conhecimento. Conteúdo educativo, não substitui orientação profissional.</p>
-        <span>© <span id="ano">2026</span> ÍRIS. Todos os direitos reservados.</span>
-    </footer>
+    <!-- PUBERDADE -->
 
-    <button class="back-to-top" type="button" aria-label="Voltar ao topo">↑</button>
-    <script src="js/main.js"></script>
+    <section class="adolescente-section">
+
+        <span class="section-tag">PUBERDADE</span>
+
+        <h2>Conhecendo as mudanças do corpo</h2>
+
+        <p>
+            A puberdade é uma etapa natural do desenvolvimento.
+            Durante esse período, o corpo passa por transformações
+            físicas e hormonais. Cada pessoa tem seu próprio ritmo,
+            por isso não é necessário comparar seu desenvolvimento
+            com o de outras meninas.
+        </p>
+
+        <div class="adolescente-grid">
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🌷</span>
+                <h3>Desenvolvimento dos seios</h3>
+                <p>
+                    O crescimento das mamas acontece gradualmente.
+                    É possível que um lado se desenvolva antes do outro,
+                    o que pode ser normal durante essa fase.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🌿</span>
+                <h3>Crescimento e pelos</h3>
+                <p>
+                    O crescimento corporal pode se intensificar.
+                    Também surgem pelos nas axilas e na região íntima,
+                    como parte do desenvolvimento.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">♡</span>
+                <h3>Pele e hormônios</h3>
+                <p>
+                    Alterações hormonais podem aumentar a oleosidade
+                    da pele e favorecer o aparecimento de espinhas.
+                    Uma rotina de cuidados pode ajudar.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">✧</span>
+                <h3>Novas transformações</h3>
+                <p>
+                    O corpo pode mudar de formato, peso e proporções.
+                    Essas transformações fazem parte do crescimento
+                    e acontecem de maneiras diferentes.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRIMEIRA MENSTRUAÇÃO -->
+
+    <section class="adolescente-section">
+
+        <span class="section-tag">PRIMEIRA MENSTRUAÇÃO</span>
+
+        <h2>Uma nova fase de descobertas</h2>
+
+        <p>
+            A primeira menstruação, também chamada de menarca,
+            é um acontecimento natural da puberdade. Ela pode
+            acontecer em diferentes idades e representa uma
+            das transformações do desenvolvimento feminino.
+        </p>
+
+        <div class="adolescente-destaque">
+            <strong>Você não precisa ter medo!</strong>
+            A menstruação é a eliminação de sangue e tecido do
+            revestimento interno do útero. É importante conhecer
+            seu funcionamento e aprender a cuidar de si durante
+            esse período.
+        </div>
+
+        <div class="adolescente-grid">
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🩷</span>
+                <h3>Como se preparar?</h3>
+                <p>
+                    Ter um absorvente na mochila, uma calcinha extra
+                    e conhecer pessoas de confiança pode ajudar
+                    a se sentir mais preparada.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🌸</span>
+                <h3>Qual absorvente escolher?</h3>
+                <p>
+                    Existem absorventes externos, internos e outras
+                    opções menstruais. A escolha depende da sua
+                    preferência, conforto e orientação adequada.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">📅</span>
+                <h3>Meu ciclo é irregular?</h3>
+                <p>
+                    Nos primeiros anos após a primeira menstruação,
+                    os ciclos podem apresentar irregularidades.
+                    Acompanhar as datas ajuda a observar seu padrão.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="adolescente-links">
+            <a href="ciclo-menstrual.html">Conhecer o ciclo menstrual →</a>
+        </div>
+
+    </section>
+
+
+    <!-- AUTOCUIDADO -->
+
+    <section class="adolescente-section">
+
+        <span class="section-tag">AUTOCUIDADO</span>
+
+        <h2>Cuidar de si também é importante</h2>
+
+        <p>
+            O autocuidado envolve hábitos que contribuem para
+            o bem-estar físico e emocional. Pequenas atitudes
+            diárias podem fazer diferença na saúde.
+        </p>
+
+        <div class="adolescente-grid">
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🧼</span>
+                <h3>Higiene corporal</h3>
+                <p>
+                    Manter hábitos de higiene, trocar roupas íntimas
+                    diariamente e respeitar os cuidados da região
+                    íntima ajudam a preservar a saúde.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🥗</span>
+                <h3>Alimentação equilibrada</h3>
+                <p>
+                    Uma alimentação variada contribui para o
+                    crescimento e fornece nutrientes importantes
+                    para o funcionamento do organismo.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🌙</span>
+                <h3>Qualidade do sono</h3>
+                <p>
+                    Dormir o suficiente ajuda na concentração,
+                    no desenvolvimento e na recuperação do corpo.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🧴</span>
+                <h3>Cuidados com a pele</h3>
+                <p>
+                    Limpar a pele suavemente, evitar espremer espinhas
+                    e utilizar produtos adequados são cuidados
+                    importantes.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="adolescente-links">
+            <a href="autocuidado.html">Explorar autocuidado →</a>
+            <a href="saude-intima.html">Conhecer saúde íntima →</a>
+        </div>
+
+    </section>
+
+
+    <!-- SAÚDE EMOCIONAL -->
+
+    <section class="adolescente-section">
+
+        <span class="section-tag">SAÚDE EMOCIONAL</span>
+
+        <h2>Seus sentimentos também merecem cuidado</h2>
+
+        <p>
+            A adolescência pode trazer novas responsabilidades,
+            inseguranças, mudanças de humor e desafios nas relações.
+            Reconhecer os próprios sentimentos é uma parte importante
+            do desenvolvimento.
+        </p>
+
+        <div class="adolescente-grid">
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">💜</span>
+                <h3>Autoestima</h3>
+                <p>
+                    Aprenda a reconhecer suas qualidades e valorizar
+                    quem você é. Sua aparência não define seu valor.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">🌻</span>
+                <h3>Comparações</h3>
+                <p>
+                    Cada pessoa tem uma história e um ritmo.
+                    Comparar seu corpo e sua vida com imagens
+                    das redes sociais pode gerar insegurança.
+                </p>
+            </article>
+
+            <article class="adolescente-card">
+                <span class="adolescente-icone">♡</span>
+                <h3>Expressar sentimentos</h3>
+                <p>
+                    Conversar com alguém de confiança sobre
+                    preocupações, medos e dificuldades pode
+                    ajudar a enfrentar momentos complicados.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="adolescente-links">
+            <a href="saude-emocional.html">Conhecer saúde emocional →</a>
+        </div>
+
+    </section>
+
+
+    <!-- MITOS E VERDADES -->
+
+    <section class="adolescente-section">
+
+        <span class="section-tag">INFORMAÇÃO E CONHECIMENTO</span>
+
+        <h2>Mitos e verdades sobre a adolescência</h2>
+
+        <ul class="adolescente-lista">
+
+            <li>
+                <strong>MITO: Todas as meninas menstruam na mesma idade.</strong>
+                A primeira menstruação acontece em idades diferentes,
+                pois cada organismo tem seu próprio desenvolvimento.
+            </li>
+
+            <li>
+                <strong>MITO: Não posso praticar exercícios menstruada.</strong>
+                A atividade física pode ser realizada durante a
+                menstruação, respeitando o conforto e os limites
+                de cada pessoa.
+            </li>
+
+            <li>
+                <strong>MITO: Ter cólicas muito fortes é sempre normal.</strong>
+                Cólicas intensas que prejudicam as atividades
+                diárias merecem avaliação de um profissional
+                de saúde.
+            </li>
+
+            <li>
+                <strong>VERDADE: O corpo muda de maneira diferente para cada pessoa.</strong>
+                O desenvolvimento não acontece de forma igual
+                para todas as meninas.
+            </li>
+
+        </ul>
+
+        <div class="adolescente-links">
+            <a href="mitos-verdades.html">Ver mais mitos e verdades →</a>
+            <a href="duvidas.html">Acessar dúvidas frequentes →</a>
+        </div>
+
+    </section>
+
+
+    <!-- SAÚDE E SEGURANÇA -->
+
+    <section class="adolescente-section">
+
+        <span class="section-tag">SAÚDE E SEGURANÇA</span>
+
+        <h2>Você merece ser respeitada e protegida</h2>
+
+        <p>
+            Conhecer seus direitos e reconhecer situações desconfortáveis
+            também fazem parte do cuidado com a saúde.
+        </p>
+
+        <div class="adolescente-destaque">
+            Seu corpo pertence a você. Ninguém tem o direito de tocar
+            em você sem consentimento, fazer comentários que provoquem
+            desconforto ou exigir segredos sobre situações que envolvam
+            seu corpo e sua segurança.
+        </div>
+
+        <ul class="adolescente-lista">
+
+            <li>
+                <strong>Converse com alguém de confiança</strong>
+                Procure um familiar, professor, responsável ou
+                profissional de saúde quando estiver preocupada
+                ou precisar de ajuda.
+            </li>
+
+            <li>
+                <strong>Não ignore situações desconfortáveis</strong>
+                Você pode dizer não e procurar ajuda quando alguém
+                ultrapassar seus limites.
+            </li>
+
+            <li>
+                <strong>Procure atendimento quando necessário</strong>
+                Dores intensas, alterações persistentes ou dúvidas
+                sobre seu desenvolvimento podem ser conversadas
+                com um profissional de saúde.
+            </li>
+
+        </ul>
+
+        <div class="adolescente-links">
+            <a href="atendimento.html">Encontrar atendimento →</a>
+            <a href="ajuda.html">Onde buscar ajuda →</a>
+        </div>
+
+        <p class="adolescente-aviso">
+            Em situações de emergência, ligue 190 (Polícia Militar)
+            ou 192 (SAMU). Para orientação sobre violência contra
+            mulheres, o Ligue 180 oferece atendimento. O CVV 188
+            oferece apoio emocional gratuito.
+        </p>
+
+    </section>
+
+
+    <!-- ENCERRAMENTO -->
+
+    <section class="cta-section">
+
+        <span class="section-tag">CONTINUE DESCOBRINDO</span>
+
+        <h2>Conhecimento também é uma forma de cuidado.</h2>
+
+        <p>
+            Continue explorando a ÍRIS e encontre informações
+            para compreender melhor seu corpo, suas emoções
+            e sua saúde.
+        </p>
+
+        <a href="index.html" class="primary-button">
+            Voltar ao início →
+        </a>
+
+    </section>
+
+</main>
+
+
+<footer class="footer">
+
+    <div class="footer-logo">
+        <h2>ÍRIS</h2>
+        <p>Saúde feminina e autocuidado.</p>
+    </div>
+
+    <p>
+        Informação e acolhimento para uma vida com mais conhecimento.
+        Conteúdo educativo, não substitui orientação profissional.
+    </p>
+
+    <span>
+        © <span id="ano">2026</span> ÍRIS. Todos os direitos reservados.
+    </span>
+
+</footer>
+
+<button class="back-to-top" type="button" aria-label="Voltar ao topo">
+    ↑
+</button>
+
+<script src="js/main.js"></script>
+
 </body>
 </html>

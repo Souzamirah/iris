@@ -5,92 +5,142 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Cadastro | ÍRIS</title>
-    <meta name="description" content="Crie sua conta no ÍRIS.">
+    <title>Criar conta | ÍRIS</title>
+    <meta name="description" content="Crie sua conta no ÍRIS e faça parte de um espaço de informação e acolhimento.">
+
+    <link rel="icon" type="image/png" href="assets/images/logo-rosa.png">
 
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/pages.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/auth.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <main class="pagina-cadastro">
+<main class="auth-pagina">
 
-        <section class="cadastro-container">
+    <section class="auth-container">
 
-            <div class="cadastro-intro">
-                <h1>Bem-vinda ao ÍRIS 🌷</h1>
+        <aside class="auth-lateral">
+
+            <a href="index.html" class="auth-logo">
+                <img src="assets/images/iris-logo.png" alt="Logo ÍRIS">
+                <div>
+                    <h2>ÍRIS</h2>
+                    <span>SAÚDE FEMININA</span>
+                </div>
+            </a>
+
+            <div class="auth-lateral-text">
+                <h1>Um espaço para conhecer, cuidar e florescer.</h1>
+
                 <p>
-                    Crie sua conta para fazer parte de um espaço
-                    de informação, cuidado e acolhimento.
+                    Informação, acolhimento e cuidado.
+                    Faça parte de uma comunidade que valoriza
+                    a saúde e o bem-estar feminino.
+                </p>
+            </div>
+
+            <p class="auth-frase">
+                ÍRIS — Informação também é uma forma de cuidado. 🌷
+            </p>
+
+        </aside>
+
+        <div class="auth-formulario">
+
+            <div class="auth-titulo">
+                <h2>Crie sua conta</h2>
+                <p>
+                    Preencha seus dados para fazer parte do espaço ÍRIS.
                 </p>
             </div>
 
             <form id="form-cadastro">
 
-                <div class="campo-cadastro">
+                <div class="auth-campo">
                     <label for="nome">Nome</label>
-                    <input 
-                        type="text" 
-                        id="nome" 
+                    <input
+                        type="text"
+                        id="nome"
                         name="nome"
                         placeholder="Digite seu nome"
+                        autocomplete="name"
                         required
                     >
                 </div>
 
-                <div class="campo-cadastro">
+                <div class="auth-campo">
+                    <label for="data-nascimento">Data de nascimento</label>
+                    <input
+                        type="date"
+                        id="data-nascimento"
+                        name="data-nascimento"
+                        autocomplete="bday"
+                    >
+                    <small class="auth-ajuda">
+                        Informação opcional, utilizada para personalizar sua experiência no ÍRIS.
+                    </small>
+                </div>
+
+                <div class="auth-campo">
                     <label for="email">E-mail</label>
-                    <input 
-                        type="email" 
-                        id="email" 
+                    <input
+                        type="email"
+                        id="email"
                         name="email"
                         placeholder="Digite seu e-mail"
+                        autocomplete="email"
                         required
                     >
                 </div>
 
-                <div class="campo-cadastro">
+                <div class="auth-campo">
                     <label for="senha">Senha</label>
-                    <input 
-                        type="password" 
-                        id="senha" 
+                    <input
+                        type="password"
+                        id="senha"
                         name="senha"
                         placeholder="Crie uma senha"
                         minlength="6"
+                        autocomplete="new-password"
                         required
                     >
                 </div>
 
-                <div class="campo-cadastro">
-                    <label for="confirmar-senha">Confirmar senha</label>
-                    <input 
-                        type="password" 
-                        id="confirmar-senha" 
-                        name="confirmar-senha"
-                        placeholder="Digite a senha novamente"
-                        minlength="6"
-                        required
-                    >
-                </div>
-
-                <button type="submit" id="botao-cadastro">
-                    Criar conta
+                <button
+                    type="submit"
+                    id="botao-cadastro"
+                    class="auth-botao"
+                >
+                    Criar minha conta
                 </button>
 
-                <p id="mensagem-cadastro"></p>
+                <p id="mensagem-cadastro" aria-live="polite"></p>
 
             </form>
 
-            <p class="cadastro-login">
+            <p class="auth-alternativa">
                 Já possui uma conta?
                 <a href="login.html">Entrar</a>
             </p>
 
-        </section>
+            <a href="index.html" class="auth-voltar">
+                ← Voltar para o início
+            </a>
 
-    </main>
-    
-    <script type="module" src="js/cadastro.js"></script>
+        </div>
+
+    </section>
+
+</main>
+
+<script type="module" src="js/cadastro.js"></script>
+
 </body>
 </html>

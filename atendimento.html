@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Encontre atendimento | ÍRIS</title>
+    <meta name="description" content="Encontre serviços de saúde próximos de você.">
+
+    <link rel="icon" href="assets/images/logo-rosa.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/atendimento.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/iris-logo.png" alt="Logo ÍRIS" class="logo-flower">
+            </a>
+            <div>
+                <h1>ÍRIS</h1>
+                <p>SAÚDE FEMININA</p>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="index.html">Início</a>
+            <a href="autocuidado.html">Autocuidado</a>
+            <a href="ciclo-menstrual.html">Ciclo menstrual</a>
+            <a href="saude-intima.html">Saúde íntima</a>
+            <a href="perfil.html">Meu perfil</a>
+        </nav>
+    </header>
+
+    <main class="atendimento-container">
+
+        <section class="atendimento-intro">
+            <span class="atendimento-etiqueta">CUIDADO E ACESSO À SAÚDE</span>
+            <h2>Encontre atendimento</h2>
+            <p>
+                Cuidar da saúde também significa saber onde buscar ajuda.
+                Encontre hospitais, unidades de saúde e outros serviços
+                próximos de você.
+            </p>
+        </section>
+
+        <section class="localizacao-box">
+            <div class="localizacao-icone">📍</div>
+
+            <h3>Encontre serviços próximos</h3>
+            <p>
+                Informe sua cidade ou permita o acesso à sua localização
+                para encontrar serviços de saúde na região.
+            </p>
+
+            <input
+                type="text"
+                id="localizacao"
+                class="campo-localizacao"
+                placeholder="Digite sua cidade ou bairro"
+                aria-label="Digite sua cidade ou bairro"
+            >
+
+            <div class="localizacao-botoes">
+                <button class="botao-localizacao" id="buscar-local" type="button">
+                    Buscar serviços
+                </button>
+
+                <button class="botao-localizacao botao-secundario" id="usar-localizacao" type="button">
+                    Usar minha localização
+                </button>
+            </div>
+
+            <p id="mensagem-localizacao" aria-live="polite"></p>
+        </section>
+
+        <section class="atendimento-lista">
+            <div class="atendimento-titulo">
+                <span>ONDE BUSCAR AJUDA</span>
+                <h2>Serviços de saúde</h2>
+                <p>Escolha uma categoria para pesquisar estabelecimentos no Google Maps.</p>
+            </div>
+
+            <div class="categorias-atendimento">
+
+                <article class="categoria-card">
+                    <div class="icone">🏥</div>
+                    <h3>Hospitais</h3>
+                    <p>Encontre hospitais e unidades de atendimento hospitalar.</p>
+                    <a href="https://www.google.com/maps/search/hospitais/"
+                       target="_blank" rel="noopener noreferrer" class="botao-localizacao">
+                        Encontrar
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="icone">🩺</div>
+                    <h3>UBS</h3>
+                    <p>Localize Unidades Básicas de Saúde e serviços de atenção primária.</p>
+                    <a href="https://www.google.com/maps/search/UBS/"
+                       target="_blank" rel="noopener noreferrer" class="botao-localizacao">
+                        Encontrar
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="icone">💗</div>
+                    <h3>Ginecologistas</h3>
+                    <p>Pesquise consultórios e profissionais de ginecologia.</p>
+                    <a href="https://www.google.com/maps/search/ginecologista/"
+                       target="_blank" rel="noopener noreferrer" class="botao-localizacao">
+                        Encontrar
+                    </a>
+                </article>
+
+                <article class="categoria-card">
+                    <div class="icone">🧪</div>
+                    <h3>Laboratórios</h3>
+                    <p>Encontre laboratórios para exames e serviços de diagnóstico.</p>
+                    <a href="https://www.google.com/maps/search/laboratorios/"
+                       target="_blank" rel="noopener noreferrer" class="botao-localizacao">
+                        Encontrar
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <div class="aviso-atendimento">
+            <strong>Importante:</strong> A ÍRIS utiliza o Google Maps para
+            facilitar a busca por serviços de saúde. A disponibilidade,
+            os horários e os atendimentos devem ser confirmados diretamente
+            com cada estabelecimento.
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 ÍRIS — Saúde feminina. Informação e acolhimento.</p>
+    </footer>
+
+    <script src="js/atendimento.js"></script>
+
+</body>
+</html>

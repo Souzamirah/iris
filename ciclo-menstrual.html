@@ -39,6 +39,70 @@
             <p class="lead">Cada corpo tem seu tempo. Acompanhar as fases ajuda a entender mudanças de humor, energia e sintomas — com curiosidade, sem cobrança.</p>
         </section>
 
+<section class="content-section calendar-section">
+    <span class="section-tag">SEU CICLO, SEU TEMPO</span>
+    <h2>Seu calendário menstrual.</h2>
+
+    <p>
+        Acompanhe seu ciclo, registre a data da última menstruação
+        e visualize as fases estimadas do seu corpo em um só lugar.
+    </p>
+
+    <div class="calendar-wrap">
+        <div class="calendar">
+            <div class="calendar-header">
+                <button id="mes-anterior" type="button" aria-label="Mês anterior">‹</button>
+                <h3 id="mes-atual">—</h3>
+                <button id="mes-proximo" type="button" aria-label="Próximo mês">›</button>
+            </div>
+
+            <div class="weekdays">
+                <span>D</span><span>S</span><span>T</span>
+                <span>Q</span><span>Q</span><span>S</span><span>S</span>
+            </div>
+
+            <div class="calendar-grid" id="calendario-grid"></div>
+
+            <div class="calendar-legenda">
+                <span><i class="bolinha menstruacao"></i> Menstruação</span>
+                <span><i class="bolinha fertil"></i> Janela fértil</span>
+                <span><i class="bolinha ovulacao"></i> Ovulação</span>
+                <span><i class="bolinha folicular"></i> Fase folicular</span>
+                <span><i class="bolinha lutea"></i> Fase lútea</span>
+            </div>
+
+            <p id="dia-selecionado" style="margin-top:14px;font-size:13px;"></p>
+        </div>
+
+        <aside class="painel-ciclo">
+            <h3>Seu ciclo</h3>
+            <p>Fase estimada hoje</p>
+            <div class="resultado" id="fase-atual">—</div>
+            <div id="dia-ciclo">—</div>
+
+            <label for="data-ultima-menstruacao">1º dia da última menstruação</label>
+            <input type="date" id="data-ultima-menstruacao">
+
+            <label for="duracao-ciclo">Duração média do ciclo (dias)</label>
+            <input type="number" id="duracao-ciclo" min="20" max="60" value="28">
+
+            <label for="duracao-menstruacao">Duração da menstruação (dias)</label>
+            <input type="number" id="duracao-menstruacao" min="2" max="10" value="5">
+
+            <button id="calcular-ciclo" type="button">Atualizar calendário</button>
+
+            <p style="margin-top:18px;">Próxima menstruação estimada</p>
+            <div class="resultado" id="proxima-menstruacao">—</div>
+
+            <p class="aviso">
+                As datas são estimativas e podem variar.
+                O calendário é educativo e não deve ser usado
+                como método contraceptivo.
+            </p>
+        </aside>
+    </div>
+</section>
+
         <section class="content-section">
             <span class="section-tag">AS FASES</span>
             <h2>O que acontece em cada fase.</h2>

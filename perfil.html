@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha área | ÍRIS</title>
+    <meta name="description" content="Sua área pessoal no ÍRIS.">
+
+    <link rel="icon" href="assets/images/logo-rosa.png">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/perfil.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="perfil-pagina">
+
+    <header class="perfil-header">
+        <a href="index.html" class="perfil-logo">
+            <img src="assets/images/iris-logo.png" alt="Logo ÍRIS">
+            <div>
+                <h2>ÍRIS</h2>
+                <span>SAÚDE FEMININA</span>
+            </div>
+        </a>
+
+        <nav class="perfil-nav">
+            <a href="index.html">Início</a>
+            <a href="autocuidado.html">Autocuidado</a>
+            <a href="ciclo-menstrual.html">Ciclo menstrual</a>
+            <a href="saude-intima.html">Saúde íntima</a>
+        </nav>
+    </header>
+
+    <main class="perfil-conteudo">
+
+        <section class="perfil-boas-vindas">
+            <small>SEU ESPAÇO PESSOAL</small>
+
+            <h1 id="saudacao-usuario">Olá, seja bem-vinda! 🌷</h1>
+
+            <p>
+                Que bom ter você aqui! Este é seu espaço pessoal
+                no ÍRIS, criado para aproximar você de informações,
+                cuidados e conteúdos sobre saúde feminina.
+            </p>
+        </section>
+
+        <h2 class="perfil-secao-titulo">Explore o universo ÍRIS</h2>
+
+        <section class="perfil-cartoes">
+
+            <a href="ciclo-menstrual.html" class="perfil-card">
+                <div class="perfil-icone">🌸</div>
+                <h3>Ciclo menstrual</h3>
+                <p>
+                    Conheça as fases do ciclo menstrual e acompanhe
+                    informações sobre seu funcionamento.
+                </p>
+            </a>
+
+            <a href="autocuidado.html" class="perfil-card">
+                <div class="perfil-icone">💗</div>
+                <h3>Autocuidado</h3>
+                <p>
+                    Descubra práticas de cuidado com o corpo,
+                    a mente e o bem-estar.
+                </p>
+            </a>
+
+            <a href="saude-intima.html" class="perfil-card">
+                <div class="perfil-icone">🌷</div>
+                <h3>Saúde íntima</h3>
+                <p>
+                    Acesse informações sobre higiene íntima,
+                    prevenção e cuidados diários.
+                </p>
+            </a>
+
+            <a href="espaco-adolescente.html" class="perfil-card" id="card-adolescente" hidden>
+                <div class="perfil-icone">🌷</div>
+                <h3>Espaço Adolescente</h3>
+                <p>
+                    Encontre conteúdos sobre puberdade, primeira menstruação,
+                    autoestima e cuidados durante a adolescência.
+                </p>
+            </a>
+
+            <a href="atendimento.html" class="perfil-card">
+                <div class="perfil-icone">📍</div>
+                <h3>Encontre atendimento</h3>
+                <p>
+                    Conheça os serviços de saúde e encontre
+                    opções de atendimento.
+                </p>
+            </a>
+
+        </section>
+
+        <h2 class="perfil-secao-titulo">Minha conta</h2>
+
+        <section class="perfil-dados">
+            <h3>Dados pessoais</h3>
+
+            <div class="perfil-dado-linha">
+                <strong>Nome:</strong>
+                <span id="nome-perfil">Carregando...</span>
+            </div>
+
+            <div class="perfil-dado-linha">
+                <strong>E-mail:</strong>
+                <span id="email-usuario">Carregando...</span>
+            </div>
+
+            <div class="perfil-dado-linha">
+                <strong>Idade:</strong>
+                <span id="idade-perfil">Carregando...</span>
+            </div>
+
+            <div class="perfil-dado-linha">
+                <strong>Faixa etária:</strong>
+                <span id="faixa-etaria-perfil">Carregando...</span>
+            </div>
+
+            <button id="botao-sair" class="perfil-sair" type="button">
+                Sair da conta
+            </button>
+
+            <p id="mensagem-perfil"></p>
+        </section>
+
+    </main>
+
+    <footer class="perfil-footer">
+        © 2026 ÍRIS — Saúde feminina. Informação e acolhimento.
+    </footer>
+
+</div>
+
+<script type="module" src="js/perfil.js"></script>
+
+</body>
+</html>
